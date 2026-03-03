@@ -1,0 +1,4 @@
+com\messagerie\protocol\Packet.class
+com\messagerie\protocol\Packet$Type.class
+com\messagerie\protocol\MessageDTO.class
+com\messagerie\protocol\UserDTO.class

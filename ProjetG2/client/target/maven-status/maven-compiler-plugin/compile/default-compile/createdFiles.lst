@@ -1,0 +1,10 @@
+com\messagerie\controller\LoginController$1.class
+com\messagerie\service\ClientSession.class
+com\messagerie\controller\LoginController.class
+com\messagerie\service\ServerConnection.class
+com\messagerie\controller\RegisterController.class
+com\messagerie\controller\ChatController$1.class
+com\messagerie\controller\RegisterController$1.class
+com\messagerie\controller\ChatController.class
+com\messagerie\controller\ChatController$MemberCell.class
+com\messagerie\MainApp.class

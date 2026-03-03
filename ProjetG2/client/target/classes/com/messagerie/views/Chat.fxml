@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.messagerie.controller.ChatController"
+            style="-fx-background-color: #1a1a2e;">
+
+    <!-- Sidebar gauche : liste des membres -->
+    <left>
+        <VBox minWidth="240" maxWidth="240"
+              style="-fx-background-color: #16213e; -fx-border-color: #0f3460; -fx-border-width: 0 1 0 0;">
+
+            <!-- En-tête sidebar -->
+            <VBox spacing="4" style="-fx-padding: 16; -fx-background-color: #0f3460;">
+                <Label fx:id="lblCurrentUser" text="Utilisateur"
+                       style="-fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 13px;"/>
+                <Label fx:id="lblConnectionStatus" text="● Connecté"
+                       style="-fx-text-fill: #27ae60; -fx-font-size: 11px;"/>
+            </VBox>
+
+            <!-- Titre membres -->
+            <HBox alignment="CENTER_LEFT" spacing="8" style="-fx-padding: 10 16 6 16;">
+                <Label text="Membres" style="-fx-text-fill: #a0aec0; -fx-font-size: 12px; -fx-font-weight: bold;"/>
+                <Button text="↻" onAction="#onRefreshMembers"
+                        style="-fx-background-color: transparent; -fx-text-fill: #3498db;
+                               -fx-font-size: 14px; -fx-cursor: hand; -fx-padding: 0 4;"/>
+            </HBox>
+
+            <!-- Liste membres -->
+            <ListView fx:id="lvMembers" VBox.vgrow="ALWAYS"
+                      style="-fx-background-color: transparent; -fx-border-color: transparent;"/>
+
+            <!-- Déconnexion -->
+            <Button text="Déconnexion" onAction="#onLogout"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: #c0392b; -fx-text-fill: white; -fx-font-size: 13px;
+                           -fx-font-weight: bold; -fx-cursor: hand; -fx-padding: 12; -fx-background-radius: 0;"/>
+        </VBox>
+    </left>
+
+    <!-- Zone principale : messages -->
+    <center>
+        <VBox style="-fx-background-color: #1a1a2e;">
+
+            <!-- En-tête conversation -->
+            <HBox alignment="CENTER_LEFT" style="-fx-padding: 14 20; -fx-background-color: #16213e;
+                                                  -fx-border-color: #0f3460; -fx-border-width: 0 0 1 0;">
+                <Label fx:id="lblSelectedContact" text="Sélectionnez un contact"
+                       style="-fx-text-fill: white; -fx-font-size: 15px; -fx-font-weight: bold;"/>
+            </HBox>
+
+            <!-- Scrollpane messages -->
+            <ScrollPane fx:id="scrollPane" VBox.vgrow="ALWAYS"
+                        fitToWidth="true" pannable="false"
+                        style="-fx-background-color: transparent; -fx-background: transparent;
+                               -fx-border-color: transparent;">
+                <VBox fx:id="vboxMessages" spacing="4"
+                      style="-fx-background-color: #1a1a2e; -fx-padding: 10 0;"/>
+            </ScrollPane>
+
+            <!-- Zone de saisie -->
+            <HBox spacing="10" style="-fx-padding: 12 16; -fx-background-color: #16213e;
+                                       -fx-border-color: #0f3460; -fx-border-width: 1 0 0 0;"
+                  alignment="CENTER">
+                <TextField fx:id="tfMessage" HBox.hgrow="ALWAYS"
+                           promptText="Tapez votre message... (Entrée pour envoyer)"
+                           onKeyPressed="#onMessageKeyPressed"
+                           style="-fx-background-color: #0f3460; -fx-text-fill: white;
+                                  -fx-prompt-text-fill: #718096; -fx-border-color: #2d3748;
+                                  -fx-border-radius: 20; -fx-background-radius: 20; -fx-padding: 10 16;"/>
+                <Button fx:id="btnSend" text="Envoyer ➤" onAction="#onSendMessage"
+                        style="-fx-background-color: #3498db; -fx-text-fill: white;
+                               -fx-font-weight: bold; -fx-background-radius: 20;
+                               -fx-padding: 10 18; -fx-cursor: hand;"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

@@ -1,0 +1,14 @@
+com\messagerie\server\MainServer.class
+com\messagerie\model\User$Status.class
+com\messagerie\util\HibernateUtil.class
+com\messagerie\model\Message$Statut.class
+com\messagerie\repository\UserRepository.class
+com\messagerie\model\User.class
+com\messagerie\model\User$Role.class
+com\messagerie\repository\MessageRepository.class
+com\messagerie\model\Message.class
+com\messagerie\service\AuthService.class
+com\messagerie\service\MessageService.class
+com\messagerie\server\ClientHandler$1.class
+com\messagerie\server\ClientHandler.class
+com\messagerie\util\ServerLogger.class

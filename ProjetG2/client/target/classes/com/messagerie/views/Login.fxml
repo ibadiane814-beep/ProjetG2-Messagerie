@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.messagerie.controller.LoginController"
+      alignment="CENTER" spacing="18"
+      style="-fx-background-color: #1a1a2e; -fx-padding: 50;">
+
+    <!-- Logo / Titre -->
+    <VBox alignment="CENTER" spacing="4">
+        <Label text="💬" style="-fx-font-size: 48px;"/>
+        <Label text="Messagerie Association" style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: white;"/>
+        <Label text="G2 — Connexion" style="-fx-font-size: 13px; -fx-text-fill: #a0aec0;"/>
+    </VBox>
+
+    <!-- Formulaire -->
+    <VBox spacing="12" maxWidth="340" style="-fx-background-color: #16213e; -fx-background-radius: 12; -fx-padding: 28;">
+        <Label text="Nom d'utilisateur" style="-fx-text-fill: #a0aec0; -fx-font-size: 12px;"/>
+        <TextField fx:id="tfUsername" promptText="Entrez votre identifiant"
+                   style="-fx-background-color: #0f3460; -fx-text-fill: white; -fx-prompt-text-fill: #718096;
+                          -fx-border-color: #2d3748; -fx-border-radius: 6; -fx-background-radius: 6; -fx-padding: 10;"/>
+
+        <Label text="Mot de passe" style="-fx-text-fill: #a0aec0; -fx-font-size: 12px;"/>
+        <PasswordField fx:id="tfPassword" promptText="Entrez votre mot de passe"
+                       style="-fx-background-color: #0f3460; -fx-text-fill: white; -fx-prompt-text-fill: #718096;
+                              -fx-border-color: #2d3748; -fx-border-radius: 6; -fx-background-radius: 6; -fx-padding: 10;"/>
+
+        <Label fx:id="lblError" text="" wrapText="true"
+               style="-fx-text-fill: #e74c3c; -fx-font-size: 12px;"/>
+
+        <Button fx:id="btnLogin" text="Se connecter" onAction="#onLogin"
+                maxWidth="Infinity"
+                style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-size: 14px;
+                       -fx-font-weight: bold; -fx-background-radius: 6; -fx-padding: 12;
+                       -fx-cursor: hand;"/>
+
+        <Separator style="-fx-background-color: #2d3748;"/>
+
+        <Button fx:id="btnRegister" text="Pas encore de compte ? S'inscrire"
+                onAction="#onRegister" maxWidth="Infinity"
+                style="-fx-background-color: transparent; -fx-text-fill: #3498db; -fx-font-size: 13px;
+                       -fx-cursor: hand; -fx-border-color: #3498db; -fx-border-radius: 6; -fx-padding: 10;"/>
+    </VBox>
+</VBox>

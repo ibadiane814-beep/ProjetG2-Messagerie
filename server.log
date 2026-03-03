@@ -1,0 +1,169 @@
+[2026-03-01 02:58:05] INFO         : Hibernate initialisé.
+[2026-03-01 02:58:05] INFO         : Serveur démarré sur le port 5000
+[2026-03-01 02:58:05] INFO         : En attente de connexions...
+[2026-03-01 03:13:28] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-01 03:13:29] INFO         : Inscription réussie : alice
+[2026-03-01 03:13:33] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-01 03:15:08] INFO         : Arrêt du serveur...
+[2026-03-01 03:15:08] INFO         : Serveur arrêté.
+[2026-03-01 03:15:17] INFO         : Hibernate initialisé.
+[2026-03-01 03:15:17] INFO         : Serveur démarré sur le port 5000
+[2026-03-01 03:15:17] INFO         : En attente de connexions...
+[2026-03-01 03:19:35] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-01 03:19:57] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-01 03:31:38] INFO         : Arrêt du serveur...
+[2026-03-01 03:31:38] INFO         : Serveur arrêté.
+[2026-03-01 03:31:52] INFO         : Hibernate initialisé.
+[2026-03-01 03:31:52] INFO         : Serveur démarré sur le port 5000
+[2026-03-01 03:31:52] INFO         : En attente de connexions...
+[2026-03-01 03:33:18] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-01 03:33:49] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-01 03:35:19] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-01 21:19:49] INFO         : Hibernate initialisé.
+[2026-03-01 21:19:49] INFO         : Serveur démarré sur le port 5000
+[2026-03-01 21:19:49] INFO         : En attente de connexions...
+[2026-03-01 21:22:49] INFO         : Arrêt du serveur...
+[2026-03-01 21:22:49] INFO         : Serveur arrêté.
+[2026-03-01 21:23:00] INFO         : Hibernate initialisé.
+[2026-03-01 21:23:00] INFO         : Serveur démarré sur le port 5000
+[2026-03-01 21:23:00] INFO         : En attente de connexions...
+[2026-03-01 21:23:45] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-01 21:23:48] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-01 21:23:49] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-01 21:31:47] INFO         : Arrêt du serveur...
+[2026-03-01 21:31:47] INFO         : Serveur arrêté.
+[2026-03-01 21:31:58] INFO         : Hibernate initialisé.
+[2026-03-01 21:31:58] INFO         : Serveur démarré sur le port 5000
+[2026-03-01 21:31:58] INFO         : En attente de connexions...
+[2026-03-01 21:32:44] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-01 21:35:47] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:04:15] INFO         : Hibernate initialisé.
+[2026-03-02 02:04:15] INFO         : Serveur démarré sur le port 5000
+[2026-03-02 02:04:15] INFO         : En attente de connexions...
+[2026-03-02 02:05:53] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:11:08] INFO         : Arrêt du serveur...
+[2026-03-02 02:11:08] INFO         : Serveur arrêté.
+[2026-03-02 02:12:48] INFO         : Hibernate initialisé.
+[2026-03-02 02:12:48] INFO         : Serveur démarré sur le port 5000
+[2026-03-02 02:12:48] INFO         : En attente de connexions...
+[2026-03-02 02:14:02] INFO         : Arrêt du serveur...
+[2026-03-02 02:14:02] INFO         : Serveur arrêté.
+[2026-03-02 02:14:26] INFO         : Hibernate initialisé.
+[2026-03-02 02:14:26] INFO         : Serveur démarré sur le port 5000
+[2026-03-02 02:14:26] INFO         : En attente de connexions...
+[2026-03-02 02:17:10] INFO         : Arrêt du serveur...
+[2026-03-02 02:17:10] INFO         : Serveur arrêté.
+[2026-03-02 02:17:23] INFO         : Hibernate initialisé.
+[2026-03-02 02:17:23] INFO         : Serveur démarré sur le port 5000
+[2026-03-02 02:17:23] INFO         : En attente de connexions...
+[2026-03-02 02:18:03] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:18:04] ERREUR       : LOGIN ERREUR : java.lang.Exception - Mot de passe incorrect.
+[2026-03-02 02:20:01] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:20:01] ERREUR       : LOGIN ERREUR : java.lang.Exception - Mot de passe incorrect.
+[2026-03-02 02:20:02] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:20:03] ERREUR       : LOGIN ERREUR : java.lang.Exception - Mot de passe incorrect.
+[2026-03-02 02:20:32] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:20:32] ERREUR       : LOGIN ERREUR : java.lang.Exception - Mot de passe incorrect.
+[2026-03-02 02:20:42] INFO         : Arrêt du serveur...
+[2026-03-02 02:20:42] INFO         : Serveur arrêté.
+[2026-03-02 02:20:51] INFO         : Hibernate initialisé.
+[2026-03-02 02:20:51] INFO         : Serveur démarré sur le port 5000
+[2026-03-02 02:20:51] INFO         : En attente de connexions...
+[2026-03-02 02:21:14] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:21:15] ERREUR       : LOGIN ERREUR : java.lang.Exception - Mot de passe incorrect.
+[2026-03-02 02:22:45] INFO         : Arrêt du serveur...
+[2026-03-02 02:22:45] INFO         : Serveur arrêté.
+[2026-03-02 02:22:54] INFO         : Hibernate initialisé.
+[2026-03-02 02:22:54] INFO         : Serveur démarré sur le port 5000
+[2026-03-02 02:22:54] INFO         : En attente de connexions...
+[2026-03-02 02:23:11] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:23:12] CONNEXION    : alice
+[2026-03-02 02:24:12] MESSAGE      : alice → bob
+[2026-03-02 02:25:02] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:25:02] ERREUR       : LOGIN ERREUR : java.lang.Exception - Mot de passe incorrect.
+[2026-03-02 02:25:10] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:25:10] ERREUR       : LOGIN ERREUR : java.lang.Exception - Mot de passe incorrect.
+[2026-03-02 02:25:11] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:25:11] ERREUR       : LOGIN ERREUR : java.lang.Exception - Mot de passe incorrect.
+[2026-03-02 02:26:59] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:26:59] CONNEXION    : bob
+[2026-03-02 02:27:40] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:27:40] INFO         : Inscription réussie : Ismaila
+[2026-03-02 02:29:33] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:30:17] INFO         : Arrêt du serveur...
+[2026-03-02 02:30:17] INFO         : Serveur arrêté.
+[2026-03-02 02:30:26] INFO         : Hibernate initialisé.
+[2026-03-02 02:30:26] INFO         : Serveur démarré sur le port 5000
+[2026-03-02 02:30:26] INFO         : En attente de connexions...
+[2026-03-02 02:30:52] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:45:51] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:45:55] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:45:55] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:46:28] INFO         : Arrêt du serveur...
+[2026-03-02 02:46:28] INFO         : Serveur arrêté.
+[2026-03-02 02:46:38] INFO         : Hibernate initialisé.
+[2026-03-02 02:46:38] INFO         : Serveur démarré sur le port 5000
+[2026-03-02 02:46:38] INFO         : En attente de connexions...
+[2026-03-02 02:47:39] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:49:57] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:49:58] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:50:22] INFO         : Arrêt du serveur...
+[2026-03-02 02:50:22] INFO         : Serveur arrêté.
+[2026-03-02 02:50:32] INFO         : Hibernate initialisé.
+[2026-03-02 02:50:32] INFO         : Serveur démarré sur le port 5000
+[2026-03-02 02:50:32] INFO         : En attente de connexions...
+[2026-03-02 02:51:11] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:51:11] ERREUR       : ERREUR : java.lang.ClassCastException - cannot assign instance of java.time.LocalDateTime to field com.messagerie.protocol.Packet.timestamp of type java.lang.String in instance of com.messagerie.protocol.Packet
+[2026-03-02 02:51:59] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:51:59] ERREUR       : ERREUR : java.lang.ClassCastException - cannot assign instance of java.time.LocalDateTime to field com.messagerie.protocol.Packet.timestamp of type java.lang.String in instance of com.messagerie.protocol.Packet
+[2026-03-02 02:52:13] INFO         : Arrêt du serveur...
+[2026-03-02 02:52:14] INFO         : Serveur arrêté.
+[2026-03-02 02:52:24] INFO         : Hibernate initialisé.
+[2026-03-02 02:52:24] INFO         : Serveur démarré sur le port 5000
+[2026-03-02 02:52:24] INFO         : En attente de connexions...
+[2026-03-02 02:52:50] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:52:50] ERREUR       : ERREUR : java.io.InvalidClassException - com.messagerie.protocol.Packet; local class incompatible: stream classdesc serialVersionUID = 1, local class serialVersionUID = 2
+[2026-03-02 02:55:25] INFO         : Arrêt du serveur...
+[2026-03-02 02:55:25] INFO         : Serveur arrêté.
+[2026-03-02 02:55:47] INFO         : Hibernate initialisé.
+[2026-03-02 02:55:47] INFO         : Serveur démarré sur le port 5000
+[2026-03-02 02:55:47] INFO         : En attente de connexions...
+[2026-03-02 02:56:22] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:59:59] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 02:59:59] ERREUR       : ERREUR : java.lang.ClassCastException - cannot assign instance of java.time.LocalDateTime to field com.messagerie.protocol.Packet.timestamp of type java.lang.String in instance of com.messagerie.protocol.Packet
+[2026-03-02 03:01:24] INFO         : Arrêt du serveur...
+[2026-03-02 03:01:24] INFO         : Serveur arrêté.
+[2026-03-02 03:01:35] INFO         : Hibernate initialisé.
+[2026-03-02 03:01:35] INFO         : Serveur démarré sur le port 5000
+[2026-03-02 03:01:35] INFO         : En attente de connexions...
+[2026-03-02 03:02:11] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 03:02:11] INFO         : Tentative inscription : Ismaila
+[2026-03-02 03:02:11] ERREUR       : Erreur inscription : java.lang.Exception - Nom d'utilisateur déjà pris : Ismaila
+[2026-03-02 03:03:25] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 03:03:25] INFO         : Tentative inscription : ismaila2
+[2026-03-02 03:03:25] INFO         : Inscription OK, envoi réponse...
+[2026-03-02 03:03:25] INFO         : Réponse envoyée !
+[2026-03-02 03:04:52] INFO         : Arrêt du serveur...
+[2026-03-02 03:04:52] INFO         : Serveur arrêté.
+[2026-03-02 03:05:01] INFO         : Hibernate initialisé.
+[2026-03-02 03:05:01] INFO         : Serveur démarré sur le port 5000
+[2026-03-02 03:05:01] INFO         : En attente de connexions...
+[2026-03-02 03:05:34] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 03:05:34] INFO         : Tentative inscription : Aminata
+[2026-03-02 03:05:35] INFO         : Inscription OK, envoi réponse...
+[2026-03-02 03:05:35] INFO         : Réponse envoyée !
+[2026-03-02 03:05:51] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-02 03:05:51] CONNEXION    : Aminata
+[2026-03-02 03:27:17] INFO         : Arrêt du serveur...
+[2026-03-02 03:27:17] INFO         : Serveur arrêté.
+[2026-03-03 15:23:26] INFO         : Hibernate initialisé.
+[2026-03-03 15:23:26] INFO         : Serveur démarré sur le port 5000
+[2026-03-03 15:23:26] INFO         : En attente de connexions...
+[2026-03-03 15:24:23] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-03 15:24:24] CONNEXION    : alice
+[2026-03-03 15:30:05] MESSAGE      : alice → charlie
+[2026-03-03 15:43:57] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-03 15:44:23] INFO         : Nouvelle connexion depuis /127.0.0.1
+[2026-03-03 15:44:23] CONNEXION    : bob
+[2026-03-03 15:44:36] MESSAGE      : bob → alice
+[2026-03-03 15:45:09] DECONNEXION  : alice

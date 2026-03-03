@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.messagerie.controller.RegisterController"
+      alignment="CENTER" spacing="18"
+      style="-fx-background-color: #1a1a2e; -fx-padding: 50;">
+
+    <VBox alignment="CENTER" spacing="4">
+        <Label text="✍️" style="-fx-font-size: 42px;"/>
+        <Label text="Créer un compte" style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: white;"/>
+        <Label text="Messagerie Association G2" style="-fx-font-size: 13px; -fx-text-fill: #a0aec0;"/>
+    </VBox>
+
+    <VBox spacing="11" maxWidth="340" style="-fx-background-color: #16213e; -fx-background-radius: 12; -fx-padding: 28;">
+        <Label text="Nom d'utilisateur" style="-fx-text-fill: #a0aec0; -fx-font-size: 12px;"/>
+        <TextField fx:id="tfUsername" promptText="Choisissez un identifiant unique"
+                   style="-fx-background-color: #0f3460; -fx-text-fill: white; -fx-prompt-text-fill: #718096;
+                          -fx-border-color: #2d3748; -fx-border-radius: 6; -fx-background-radius: 6; -fx-padding: 10;"/>
+
+        <Label text="Mot de passe" style="-fx-text-fill: #a0aec0; -fx-font-size: 12px;"/>
+        <PasswordField fx:id="tfPassword" promptText="Minimum 6 caractères"
+                       style="-fx-background-color: #0f3460; -fx-text-fill: white; -fx-prompt-text-fill: #718096;
+                              -fx-border-color: #2d3748; -fx-border-radius: 6; -fx-background-radius: 6; -fx-padding: 10;"/>
+
+        <Label text="Confirmer le mot de passe" style="-fx-text-fill: #a0aec0; -fx-font-size: 12px;"/>
+        <PasswordField fx:id="tfConfirmPassword" promptText="Répétez le mot de passe"
+                       style="-fx-background-color: #0f3460; -fx-text-fill: white; -fx-prompt-text-fill: #718096;
+                              -fx-border-color: #2d3748; -fx-border-radius: 6; -fx-background-radius: 6; -fx-padding: 10;"/>
+
+        <Label text="Rôle" style="-fx-text-fill: #a0aec0; -fx-font-size: 12px;"/>
+        <ComboBox fx:id="cbRole" maxWidth="Infinity"
+                  style="-fx-background-color: #0f3460; -fx-mark-color: white; -fx-background-radius: 6;"/>
+
+        <Label fx:id="lblStatus" text="" wrapText="true"
+               style="-fx-font-size: 12px;"/>
+
+        <Button fx:id="btnRegister" text="S'inscrire" onAction="#onRegister"
+                maxWidth="Infinity"
+                style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-size: 14px;
+                       -fx-font-weight: bold; -fx-background-radius: 6; -fx-padding: 12; -fx-cursor: hand;"/>
+
+        <Button text="← Retour à la connexion" onAction="#onBackToLogin"
+                maxWidth="Infinity"
+                style="-fx-background-color: transparent; -fx-text-fill: #a0aec0; -fx-font-size: 12px;
+                       -fx-cursor: hand; -fx-padding: 8;"/>
+    </VBox>
+</VBox>

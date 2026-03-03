@@ -1,0 +1,10 @@
+C:\Users\Ismaila\ProjetG2_Messagerie\ProjetG2\server\src\main\java\com\messagerie\model\Message.java
+C:\Users\Ismaila\ProjetG2_Messagerie\ProjetG2\server\src\main\java\com\messagerie\model\User.java
+C:\Users\Ismaila\ProjetG2_Messagerie\ProjetG2\server\src\main\java\com\messagerie\repository\MessageRepository.java
+C:\Users\Ismaila\ProjetG2_Messagerie\ProjetG2\server\src\main\java\com\messagerie\repository\UserRepository.java
+C:\Users\Ismaila\ProjetG2_Messagerie\ProjetG2\server\src\main\java\com\messagerie\server\ClientHandler.java
+C:\Users\Ismaila\ProjetG2_Messagerie\ProjetG2\server\src\main\java\com\messagerie\server\MainServer.java
+C:\Users\Ismaila\ProjetG2_Messagerie\ProjetG2\server\src\main\java\com\messagerie\service\AuthService.java
+C:\Users\Ismaila\ProjetG2_Messagerie\ProjetG2\server\src\main\java\com\messagerie\service\MessageService.java
+C:\Users\Ismaila\ProjetG2_Messagerie\ProjetG2\server\src\main\java\com\messagerie\util\HibernateUtil.java
+C:\Users\Ismaila\ProjetG2_Messagerie\ProjetG2\server\src\main\java\com\messagerie\util\ServerLogger.java

@@ -1,0 +1,68 @@
+/* ─── Style global ────────────────────────────────────────── */
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* ─── TextField et PasswordField focus ────────────────────── */
+.text-field:focused,
+.password-field:focused {
+    -fx-border-color: #3498db !important;
+    -fx-effect: dropshadow(gaussian, rgba(52,152,219,0.4), 6, 0, 0, 0);
+}
+
+/* ─── Boutons hover ───────────────────────────────────────── */
+.button:hover {
+    -fx-opacity: 0.88;
+}
+.button:pressed {
+    -fx-opacity: 0.75;
+}
+
+/* ─── ListView ────────────────────────────────────────────── */
+.list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+    -fx-padding: 6 8;
+}
+.list-view .list-cell:selected {
+    -fx-background-color: #0f3460;
+    -fx-background-radius: 6;
+}
+.list-view .list-cell:hover {
+    -fx-background-color: rgba(52,152,219,0.15);
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+/* ─── ScrollPane ──────────────────────────────────────────── */
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8;
+}
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #2d3748;
+    -fx-background-radius: 4;
+}
+
+/* ─── ComboBox ────────────────────────────────────────────── */
+.combo-box {
+    -fx-background-color: #0f3460;
+    -fx-text-fill: white;
+    -fx-border-color: #2d3748;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 4;
+}
+.combo-box .list-cell {
+    -fx-text-fill: white;
+    -fx-background-color: #0f3460;
+}
+
+/* ─── Separator ───────────────────────────────────────────── */
+.separator .line {
+    -fx-border-color: #2d3748;
+}
