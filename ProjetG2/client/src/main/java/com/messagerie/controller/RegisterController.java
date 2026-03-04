@@ -54,7 +54,7 @@ public class RegisterController {
                 conn = new ServerConnection();
                 conn.connectFresh(this::handlePacket, () ->
                         Platform.runLater(() -> {
-                            // Ne pas afficher erreur si inscription déjà réussie
+                            // Pour Ne pas afficher erreur si l'inscription est déjà réussie
                             btnRegister.setDisable(false);
                         })
                 );
@@ -96,7 +96,7 @@ public class RegisterController {
     private void onBackToLogin() {
         MainApp.showLogin();
     }
-
+//
     private void showStatus(String msg, boolean success) {
         lblStatus.setText(msg);
         lblStatus.setStyle(success
