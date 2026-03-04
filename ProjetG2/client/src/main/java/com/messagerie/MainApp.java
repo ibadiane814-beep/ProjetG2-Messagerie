@@ -50,6 +50,7 @@ public class MainApp extends Application {
         } catch (Exception e) {
             e.printStackTrace();
         }
+
     }
 
     public static Stage getPrimaryStage() { return primaryStage; }
