@@ -24,7 +24,7 @@ public class LoginController {
         String password = tfPassword.getText();
 
         if (username.isEmpty() || password.isEmpty()) {
-            showError("Veuillez remplir tous les champs.");
+            showError("Veuillez remplir tous les champs");
             return;
         }
 

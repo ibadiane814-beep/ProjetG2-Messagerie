@@ -54,7 +54,7 @@ public class RegisterController {
                 conn = new ServerConnection();
                 conn.connectFresh(this::handlePacket, () ->
                         Platform.runLater(() -> {
-                            // Pour Ne pas afficher erreur si l'inscription est déjà réussie
+                            // Pour Ne pas des afficher erreur si l'inscription est déjà réussie
                             btnRegister.setDisable(false);
                         })
                 );
@@ -78,7 +78,7 @@ public class RegisterController {
         Platform.runLater(() -> {
             switch (packet.getType()) {
                 case REGISTER_SUCCESS -> {
-                    showStatus("✅ Inscription réussie ! Vous pouvez vous connecter.", true);
+                    showStatus(" Inscription réussie ! Vous pouvez vous connecter.", true);
                     btnRegister.setDisable(false);
                     if (conn != null) conn.disconnect();
                 }
@@ -96,7 +96,7 @@ public class RegisterController {
     private void onBackToLogin() {
         MainApp.showLogin();
     }
-//
+    //
     private void showStatus(String msg, boolean success) {
         lblStatus.setText(msg);
         lblStatus.setStyle(success
