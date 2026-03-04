@@ -9,6 +9,7 @@ import javafx.scene.control.*;
 
 import java.io.IOException;
 
+
 public class RegisterController {
 
     @FXML private TextField tfUsername;
