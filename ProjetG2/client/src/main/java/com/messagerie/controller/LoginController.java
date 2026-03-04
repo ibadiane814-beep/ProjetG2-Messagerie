@@ -1,4 +1,4 @@
-package com.messagerie.controller;
+package com.messagerie.controller;//Auteur: Ismaila Badiane - Connexion utilisateurpackage com.messagerie.controller;
 
 import com.messagerie.MainApp;
 import com.messagerie.protocol.Packet;
