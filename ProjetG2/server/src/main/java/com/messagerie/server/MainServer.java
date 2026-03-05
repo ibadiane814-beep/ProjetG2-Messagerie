@@ -15,7 +15,7 @@ import java.util.concurrent.ConcurrentHashMap;
  */
 public class MainServer {
 
-    private static final int PORT = 5000;
+    private static final int  PORT = 5000;
 
     // Map username -> ClientHandler des clients connectés (RG3)
     private final Map<String, ClientHandler> connectedClients = new ConcurrentHashMap<>();
@@ -28,7 +28,7 @@ public class MainServer {
     }
 
     public void start() {
-        // Initialiser Hibernate
+        // Initialisation de Hibernate
         HibernateUtil.getSessionFactory();
         ServerLogger.logInfo("Hibernate initialisé.");
 
@@ -86,7 +86,7 @@ public class MainServer {
     }
 
     /**
-     * Diffuse un changement de statut à tous les clients connectés.
+     * changement de statut à tous les clients connectés.
      */
     public void broadcastStatusChange(String username, String status) {
         Packet p = new Packet(Packet.Type.MEMBER_STATUS_CHANGED);

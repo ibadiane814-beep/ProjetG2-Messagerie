@@ -24,12 +24,12 @@ public class LoginController {
         String password = tfPassword.getText();
 
         if (username.isEmpty() || password.isEmpty()) {
-            showError("Veuillez remplir tous les champs.");
+            showError("Veuillez remplir tous les champs");
             return;
         }
 
         btnLogin.setDisable(true);
-        lblError.setText("Connexion en cours...");
+        lblError.setText("Connexion en cour...");
         lblError.setStyle("-fx-text-fill: #a0aec0;");
 
         new Thread(() -> {
